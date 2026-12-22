@@ -150,4 +150,4 @@ administrador, y faltar el runtime de Visual C++.
 
 ---
 
-*Escape from Tarkov · Actualizado 2026-12-21 · Compartido bajo licencia MIT*
+*Escape from Tarkov · Actualizado 2026-12-22 · Compartido bajo licencia MIT*
